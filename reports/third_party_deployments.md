@@ -34,7 +34,7 @@ IQAir contributors come and go.
 
 ## 2. Reference-grade third-party monitors
 
-### 2.1 US Embassy Dhaka (AirNow)
+### 2.1 US Embassy Dhaka (AirNow) [Inactive]
 - **One BAM-1020 beta-attenuation monitor** on the US Embassy compound, Madani Avenue, Baridhara,
   Dhaka. Hourly PM2.5, 16.7 L/min through filter tape, range 0–1000 µg/m³, detection limit <1 µg/m³.
 - Publicly reported on [airnow.gov](https://www.airnow.gov) and mirrored on aqicn as
@@ -42,7 +42,7 @@ IQAir contributors come and go.
   widely used to bias-correct satellite and low-cost data.
 - Source: [bd.usembassy.gov/air-quality-data](https://bd.usembassy.gov/air-quality-data/).
 
-### 2.2 SPARTAN — Dhaka University
+### 2.2 SPARTAN — Dhaka University [Inactive]
 - Part of the global **Surface PARTiculate mAtter Network**; filter-based PM2.5 with chemical
   speciation (ions, trace metals, black carbon) plus a co-located nephelometer, on the University of
   Dhaka campus. Black carbon >8 µg/m³ has been reported here.
@@ -52,12 +52,9 @@ IQAir contributors come and go.
 
 ## 3. Low-cost sensor networks
 
-### 3.1 DoE × aqicn/WAQI — GAIA A12 (~17 stations)
-The Department of Environment runs a public low-cost layer of **GAIA A12** monitors (semi-professional,
-3 redundant sensors, ~US$200/unit) surfaced through the World Air Quality Index project. Most units
-are **co-located at or near the DoE CAMS/C-CAMS reference sites** (Agargaon, BARC/Farmgate, Agrabad,
-Boyra, Red Crescent Sylhet, DFO Barishal, BTV Rangpur, Mymensingh, Cumilla, Paba/Rajshahi, plus BUET
-and Uttara). Live network: [aqicn.org/network/doebd](https://aqicn.org/network/doebd/).
+### 3.1 DoE CAMS (~16 stations)
+The Department of Environment runs 16 Continuous Air Quality Monitoring stations (CAMS) and 15+ Compact Continuous Air Quality Monitoring Stations (C-CAMS). The CAMS are located in Agargaon, BARC/Farmgate, Agrabad,
+Boyra, Red Crescent Sylhet, DFO Barishal, BTV Rangpur, Mymensingh, Cumilla, Paba/Rajshahi, and BUET. Live network: [Real-time Air Quality Index (AQI)](http://180.211.164.219:85/).
 
 ### 3.2 PurpleAir (~17+ units)
 - The DoE operates roughly **17 PurpleAir (PA-II-SD)** units as a low-cost layer.
@@ -75,9 +72,11 @@ are city-level approximations. Source: [iqair.com/bangladesh](https://www.iqair.
 
 ### 3.4 aqicn community / AirGradient / universities
 Independent monitors surfaced on the aqicn "AirNet" map, e.g. **AirGradient at RAJUK Uttara Apartment
-Project (Sector 18)**, **ww-khulna at Rupsha Strand Road**, **Jahangirnagar University**, a
+Project (Sector 18)**, **WeatherWatch Khulna at Rupsha Strand Road**, **Jahangirnagar University**, a
 **Gulshan-2 (Rob Bhaban)** monitor, and a **BUET Azimpur** unit. Source:
 [aqicn.org/station/country/bd/bangladesh](https://aqicn.org/station/country/bd/bangladesh/).
+
+
 
 ---
 
@@ -103,7 +102,7 @@ converted tables: [`../data/existing/doe_cams.csv`](../data/existing/doe_cams.cs
 
 - U.S. Embassy Bangladesh — Air Quality Data: https://bd.usembassy.gov/air-quality-data/
 - AirNow (US Dept. of State international monitors): https://www.airnow.gov
-- DoE × WAQI network (GAIA A12): https://aqicn.org/network/doebd/
+- DoE network (CAMS): http://180.211.164.219:85/
 - aqicn Bangladesh station map: https://aqicn.org/station/country/bd/bangladesh/
 - PurpleAir Bangladesh live map: https://map.purpleair.com/bangladesh
 - IQAir Bangladesh: https://www.iqair.com/bangladesh
